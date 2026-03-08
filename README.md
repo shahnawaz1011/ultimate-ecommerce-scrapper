@@ -74,8 +74,8 @@ In the concurrent example, ThreadPoolExecutor is used to create a pool of thread
 To get started with the Ultimate E-commerce Web Scraper, clone the repository and install the required dependencies. Ensure you have Python and Jupyter notebook set up on your system.
 
 ```bash
-git clone https://github.com/Hussain-techie/ultimate-ecommerce-scraper.git
-cd ultimate-ecommerce-scraper
+git clone https://github.com/shahnawaz1011/ultimate-ecommerce-scrapper.git
+cd ultimate-ecommerce-scrapper
 pip install -r requirements.txt
 ```
 ## Deployment
